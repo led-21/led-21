@@ -4,7 +4,7 @@
 
 I design, build, and deploy **production-ready software and AI systems** that solve real-world operational problems.
 
-My background combines **6+ years of software engineering** with more than **12 years delivering 300+ multidisciplinary engineering and technology projects** across agribusiness, environmental monitoring, industrial automation, mining, BIM, geospatial systems, and public-sector applications.
+My background combines **6+ years of software engineering** with more than **12+ years delivering 300+ multidisciplinary engineering and technology projects** across agribusiness, environmental monitoring, industrial automation, mining, BIM, geospatial systems, and public-sector applications.
 
 I work across the complete solution lifecycle:
 
